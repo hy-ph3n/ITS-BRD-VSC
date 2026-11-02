@@ -28,12 +28,12 @@ main
     LDR     R6, =GPIO_D_SET     ; get address of the GPIO data set register
     MOV     R0, #0x03           ; 
 
-    STRB    R0, [R6]    ; switch on LED D08
+    STRB    R0, [R6]    ; switch on LED D08 and D09
     b .
     
     ALIGN
     END
 
 ;*
-;Dokunentation
+;Dokumentation
 ; Überflüssige Zeilen gelöscht
